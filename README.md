@@ -13,7 +13,7 @@ Open `index.html` through any web server, or serve the folder with GitHub Pages.
 - **Style:** 16 hairstyles on a bust, 3 coats on a fox, plus hair and skin colours.
 - **Tools:** grab, comb, cut, blow-dry, side-by-side compare and an automatic tour.
 
-Each system has a note on how it works, who made it and where it is used. Several recent research methods are compact versions, and their notes say so.
+Each system has a note on how it works, who made it and where it is used. Several recent research methods are compact versions of the papers.
 
 ## Files
 
